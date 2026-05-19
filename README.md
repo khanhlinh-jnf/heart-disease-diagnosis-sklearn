@@ -11,12 +11,12 @@ The project uses the **Heart Disease Dataset** (from the UCI Machine Learning Re
 - `data/`: Contains raw and preprocessed data.
 - `notebooks/`: Step-by-step implementation of EDA and ML algorithms.
   - `00_eda_data_preprocessing.ipynb`: Exploratory Data Analysis & Feature Engineering.
-  - `01_logistic_regression.ipynb`
+  - `01_naive_bayes.ipynb`
   - `02_k_nearest_neighbors.ipynb`
-  - `03_support_vector_machine.ipynb`
-  - `04_decision_tree.ipynb`
+  - `03_decision_tree.ipynb`
+  - `04_k_means.ipynb`
   - `05_random_forest.ipynb`
-  - `06_model_evaluation_comparison.ipynb`: Final comparison using Metrics (Accuracy, Precision, Recall, F1-Score, ROC-AUC).
+  - `0x_model_evaluation_comparison.ipynb`: Final comparison using Metrics (Accuracy, Precision, Recall, F1-Score, ROC-AUC).
 
 ## 🛠️ Tech Stack & Libraries
 - Python 3.x

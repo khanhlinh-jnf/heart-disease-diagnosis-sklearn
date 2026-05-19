@@ -1,0 +1,39 @@
+# Thư mục checkpoints của Jupyter Notebook & Kaggle 
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+__results__.html
+__notebook__.ipynb
+
+# Python Byte-compiled / Khởi tạo hệ thống
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cấu hình cache của Hugging Face 
+hf_cache/
+.cache/huggingface/
+
+# Thư mục chứa dữ liệu Dataset thô/đã xử lý
+**/data/vifoodvqa/
+**/data/
+evaluation/data/
+verification/data/
+
+# Kết quả đầu ra (Outputs), file Log chạy máy và các bản Calibration
+outputs/
+*.log
+
+# Các gói cài đặt dạng Editable (.pip install -e .) và môi trường ảo
+*.egg-info/
+.editable.*/
+build/
+dist/
+venv/
+.venv/
+env/
+.env
+
+# File hệ điều hành sinh ra tự động
+.DS_Store
+Thumbs.db
