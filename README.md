@@ -15,7 +15,8 @@ The project uses the **Heart Disease Dataset** (from the UCI Machine Learning Re
   - `02_k_nearest_neighbors.ipynb`
   - `03_decision_tree.ipynb`
   - `04_k_means.ipynb`
-  - `05_random_forest.ipynb`
+  - `05_support_vector_machine.ipynb`
+  - `06_random_forest.ipynb`
   - `0x_model_evaluation_comparison.ipynb`: Final comparison using Metrics (Accuracy, Precision, Recall, F1-Score, ROC-AUC).
 
 ## 🛠️ Tech Stack & Libraries
